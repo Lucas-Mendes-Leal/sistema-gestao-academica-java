@@ -1,0 +1,25 @@
+# Diretorios de build e distribuicao do NetBeans / Ant
+/build/
+/dist/
+/nbproject/private/
+
+# Arquivos compilados e auxiliares Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+sources.txt
+
+# IDEs e editores
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
