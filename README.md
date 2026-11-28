@@ -35,6 +35,25 @@ Este projeto foi desenvolvido **individualmente** dentro do prazo do semestre, s
 
 ---
 
+## Capturas de Tela
+
+### Dashboard Geral
+![Dashboard Geral](docs/screenshots/01-dashboard.png)
+
+### Gestão de Cursos
+![Gestão de Cursos](docs/screenshots/02-cursos.png)
+
+### Gestão de Matérias
+![Gestão de Matérias](docs/screenshots/03-materias.png)
+
+### Gestão de Alunos
+![Gestão de Alunos](docs/screenshots/04-alunos.png)
+
+### Gestão de Semestres
+![Gestão de Semestres](docs/screenshots/05-semestres.png)
+
+---
+
 ## Arquitetura do Projeto
 
 O código em `src/` foi organizado em camadas para manter responsabilidade clara entre interface, regras de negócio e persistência:
